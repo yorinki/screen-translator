@@ -1,0 +1,4 @@
+pillow>=10.0.0
+pytesseract>=0.3.10
+keyboard>=0.13.5
+deep-translator>=1.11.4
